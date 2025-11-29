@@ -1,0 +1,26 @@
+🔹 Failed Prompt Iterations
+Attempt
+Prompt
+Output Problem
+
+
+
+
+
+
+1
+"Give JSON list of vegetables."
+AI added explanation sentences
+2
+"Generate list of vegetables in JSON format only."
+JSON + extra notes
+3
+"Return only JSON list of vegetables. Do not add anything else."
+Returned JSON inside a markdown code block
+4
+"Strictly output raw JSON only — no intro, no explanation."
+Extra spacing / formatting issues
+5
+"Output only the raw JSON array of vegetables. NOTHING else. If broken retry."
+First fully correct output
+
